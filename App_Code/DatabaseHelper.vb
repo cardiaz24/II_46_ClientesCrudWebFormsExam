@@ -1,5 +1,8 @@
 ﻿Imports System.Data.SqlClient
 Imports System.Data
+Imports System.Configuration
+
+
 Public Class DatabaseHelper
     Private ReadOnly connectionString As String = ConfigurationManager.ConnectionStrings("ConnectionString").ConnectionString
 

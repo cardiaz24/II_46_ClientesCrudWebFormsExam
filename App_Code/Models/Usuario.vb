@@ -20,7 +20,7 @@ Public Class Usuario
             Return New Usuario() With {
                 .Id = Convert.ToInt32(row("Id")),
                 .Nombre = Convert.ToString(row("Nombre")),
-                .Apellido = Convert.ToString(row("Apellidos")),
+                .Apellidos = Convert.ToString(row("Apellidos")),
                 .Email = Convert.ToString(row("Email")),
                 .Password = Convert.ToString(row("Contrasena"))
             }

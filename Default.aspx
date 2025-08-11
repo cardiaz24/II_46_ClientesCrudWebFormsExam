@@ -45,17 +45,19 @@
             </div>
 
             <div class="col-12 col-md-4">
-                <div class="card h-100 shadow-sm border-0">
-                    <div class="card-body">
-                        <h2 class="h5 fw-semibold">Clientes</h2>
-                        <p class="mb-0 text-muted small">
-                            Información básica de clientes para fines de demostración: identificación, contacto y notas.
-                        </p>
-                    </div>
-                    <div class="card-footer bg-transparent small text-muted">
-                        Módulo informativo — sin acciones habilitadas.
-                    </div>
-                </div>
+                <a href="ClientesForm.aspx" class="text-decoration-none text-dark">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center">
+                            <h2 class="h5 fw-bold">Clientes</h2>
+                            <p class="text-muted small">
+                                Información básica de clientes para fines de demostración: identificación, contacto y notas.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent small text-muted">
+                            Ir al módulo de clientes →
+                        </div>
+                        </div>
+                </a>
             </div>
         </section>
 
